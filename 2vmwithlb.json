@@ -5,7 +5,7 @@
         "vm1Name": {
             "type": "String",
             "metadata": {
-                "description": "Virtual Machine Name"
+                "description": "Virtual Machine "
             }
         },
         "vm2Name": {
@@ -401,4 +401,5 @@
         }
     ],
     "outputs": {}
+
 }
