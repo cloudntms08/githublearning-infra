@@ -215,7 +215,7 @@
                 "[resourceId('Microsoft.Network/networkInterfaces', concat(parameters('vm1Name'),'NIC'))]"
             ],
             "tags": {
-                "displayName": "windowsVM1"
+                "displayName": "ntmswindowsVM1"
             },
             "properties": {
                 "hardwareProfile": {
